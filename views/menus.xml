@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="daj_vehicles.action_vehicle_all" model="ir.actions.act_window">
+            <field name="name">Todos</field>
+            <field name="res_model">daj_vehicles.vehicle</field>
+            <field name="view_mode">tree,form,kanban,graph</field>
+            <field name="view_id" ref="daj_vehicles.vehicle_tree" />
+            <field name="search_view_id" ref="daj_vehicles.vehicle_search" />
+        </record>
+
+        <record id="daj_vehicles.action_vehicle_active" model="ir.actions.act_window">
+            <field name="name">Activos</field>
+            <field name="res_model">daj_vehicles.vehicle</field>
+            <field name="view_mode">tree,form,kanban,graph</field>
+            <field name="view_id" ref="daj_vehicles.vehicle_tree" />
+            <field name="search_view_id" ref="daj_vehicles.vehicle_search" />
+            <field name="domain">[('active','=',True)]</field>
+        </record>
+
+        <record id="daj_vehicles.action_vehicle_inactive" model="ir.actions.act_window">
+            <field name="name">Inactivos</field>
+            <field name="res_model">daj_vehicles.vehicle</field>
+            <field name="view_mode">tree,form,kanban,graph</field>
+            <field name="view_id" ref="daj_vehicles.vehicle_tree" />
+            <field name="search_view_id" ref="daj_vehicles.vehicle_search" />
+            <field name="domain">[('active','=',False)]</field>
+        </record>
+
+        <record id="action_daj_vehicles_assignment" model="ir.actions.act_window">
+            <field name="name">Asignaciones de Vehículos</field>
+            <field name="res_model">daj_vehicles.assignment</field>
+            <field name="view_mode">tree,form,calendar</field>
+        </record>
+
+        <record id="action_vehicle_type" model="ir.actions.act_window">
+            <field name="name">Tipos de Vehículos</field>
+            <field name="res_model">daj_vehicles.vehicle_type</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+        
+        <record id="action_daj_vehicles_equipment" model="ir.actions.act_window">
+            <field name="name">Equipamientos</field>
+            <field name="res_model">daj_vehicles.equipment</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <menuitem id="daj_vehicles.root_menu" name="Vehículos internos" sequence="10" />
+
+        <menuitem id="daj_vehicles.menu_vehicles" name="Vehículos" parent="daj_vehicles.root_menu"
+            sequence="1" />
+
+        <menuitem id="daj_vehicles.menu_vehicle_all"
+            name="Todos"
+            parent="daj_vehicles.menu_vehicles"
+            action="daj_vehicles.action_vehicle_all"
+            sequence="1" />
+        <menuitem id="daj_vehicles.menu_vehicle_active"
+            name="Activos"
+            parent="daj_vehicles.menu_vehicles"
+            action="daj_vehicles.action_vehicle_active"
+            sequence="2" />
+        <menuitem id="daj_vehicles.menu_vehicle_inactive"
+            name="Inactivos"
+            parent="daj_vehicles.menu_vehicles"
+            action="daj_vehicles.action_vehicle_inactive"
+            sequence="3" />
+
+        <menuitem id="daj_vehicles.menu_assignment"
+            name="Asignaciones"
+            parent="daj_vehicles.root_menu"
+            action="action_daj_vehicles_assignment"
+            sequence="2" />
+
+         <menuitem id="menu_vehicle_type"
+            name="Tipos de Vehículos"
+            parent="daj_vehicles.root_menu"
+            action="action_vehicle_type"
+            sequence="4"/>
+
+         <menuitem id="menu_vehicle_equipment"
+            name="Equipamientos"
+            parent="daj_vehicles.root_menu"
+            action="action_daj_vehicles_equipment"
+            sequence="5"/>
+    </data>
+</odoo>

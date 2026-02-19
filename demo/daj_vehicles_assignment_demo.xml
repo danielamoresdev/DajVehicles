@@ -1,0 +1,17 @@
+<odoo>
+    <record id="assignment_seat_leon" model="daj_vehicles.assignment">
+        <field name="vehicle_id" ref="vehicle_seat_leon"/>
+        <field name="employee_id" ref="hr.employee_admin"/>
+        <field name="start_date">2024-01-10</field>
+        <field name="end_date">2024-12-31</field>
+        <field name="notes">Vehículo asignado para desplazamientos comerciales.</field>
+    </record>
+
+    <record id="assignment_kangoo" model="daj_vehicles.assignment">
+        <field name="vehicle_id" ref="vehicle_renault_kangoo"/>
+        <field name="employee_id" ref="hr.employee_qdp"/>
+        <field name="start_date">2023-06-01</field>
+        <field name="end_date">2023-12-31</field>
+        <field name="notes">Uso para transporte de herramientas y material.</field>
+    </record>
+</odoo>

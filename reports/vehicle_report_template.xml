@@ -1,0 +1,43 @@
+<odoo>
+  <template id="vehicle_fleet_report">
+    <t t-call="web.external_layout">
+      <div class="page">
+        <main>
+          <h2>Estado de la flota de vehículos</h2>
+          <table class="table table-sm table-bordered">
+            <thead>
+              <tr>
+                <th>Vehículo</th>
+                <th>Tipo</th>
+                <th>Estado</th>
+                <th>Empleado</th>
+                <th>Kilometraje</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr t-foreach="docs" t-as="v">
+                <td>
+                  <t t-esc="v.name" />
+                </td>
+                <td>
+                  <t t-esc="v.vehicle_type_id.name" />
+                </td>
+                <td>
+                  <t t-esc="v.state" />
+                </td>
+                <td>
+                  <t t-if="v.employee_id">
+                    <t t-esc="v.employee_id.name" />
+                  </t>
+                </td>
+                <td>
+                  <t t-esc="v.mileage" />
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </main>
+      </div>
+    </t>
+  </template>
+</odoo>

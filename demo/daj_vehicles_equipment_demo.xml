@@ -1,0 +1,21 @@
+<odoo>
+    <record id="equipment_gps" model="daj_vehicles.equipment">
+        <field name="name">GPS Integrado</field>
+        <field name="description">Sistema de navegación GPS integrado.</field>
+    </record>
+
+    <record id="equipment_bluetooth" model="daj_vehicles.equipment">
+        <field name="name">Bluetooth</field>
+        <field name="description">Conectividad Bluetooth para llamadas y música.</field>
+    </record>
+
+    <record id="equipment_toolbox" model="daj_vehicles.equipment">
+        <field name="name">Caja de Herramientas</field>
+        <field name="description">Kit completo de herramientas para mantenimiento.</field>
+    </record>
+
+    <record id="equipment_dashcam" model="daj_vehicles.equipment">
+        <field name="name">Dashcam</field>
+        <field name="description">Cámara frontal de grabación continua.</field>
+    </record>
+</odoo>

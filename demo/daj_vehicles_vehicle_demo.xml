@@ -1,0 +1,43 @@
+<odoo>
+    <record id="vehicle_seat_leon" model="daj_vehicles.vehicle">
+        <field name="image" type="base64" file="daj_vehicles/static/img/seat_leon.jpeg"/>
+        <field name="license_plate">1234-KLM</field>
+        <field name="brand">SEAT</field>
+        <field name="model">León</field>
+        <field name="year">2021</field>
+        <field name="vin">VSSZZZ1MZMP000001</field>
+        <field name="fuel_type">gasoline</field>
+        <field name="mileage">45200</field>
+        <field name="purchase_date">2021-03-15</field>
+        <field name="vehicle_type_id" ref="vehicle_type_car"/>
+        <field name="equipment_ids" eval="[(6, 0, [ref('equipment_gps'), ref('equipment_bluetooth')])]"/>
+    </record>
+
+    <record id="vehicle_renault_kangoo" model="daj_vehicles.vehicle">
+        <field name="image" type="base64" file="daj_vehicles/static/img/renault_kangoo.jpeg"/>
+        <field name="license_plate">5678-MNP</field>
+        <field name="brand">Renault</field>
+        <field name="model">Kangoo</field>
+        <field name="year">2020</field>
+        <field name="vin">VF1FWB2A654000002</field>
+        <field name="fuel_type">diesel</field>
+        <field name="mileage">89300</field>
+        <field name="purchase_date">2020-07-10</field>
+        <field name="vehicle_type_id" ref="vehicle_type_van"/>
+        <field name="equipment_ids" eval="[(6, 0, [ref('equipment_toolbox')])]"/>
+    </record>
+
+    <record id="vehicle_tesla_model3" model="daj_vehicles.vehicle">
+        <field name="image" type="base64" file="daj_vehicles/static/img/tesla_model_3.jpeg"/>
+        <field name="license_plate">9012-XYZ</field>
+        <field name="brand">Tesla</field>
+        <field name="model">Model 3</field>
+        <field name="year">2023</field>
+        <field name="vin">5YJ3E7EA7PF000003</field>
+        <field name="fuel_type">electric</field>
+        <field name="mileage">12300</field>
+        <field name="purchase_date">2023-01-20</field>
+        <field name="vehicle_type_id" ref="vehicle_type_electric"/>
+        <field name="equipment_ids" eval="[(6, 0, [ref('equipment_gps'), ref('equipment_dashcam')])]"/>
+    </record>
+</odoo>

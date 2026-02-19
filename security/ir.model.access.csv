@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+daj_vehicles.vehicle_basic_user,daj_vehicles.vehicle_basic_user,model_daj_vehicles_vehicle,base.group_user,1,1,1,0
+daj_vehicles.assignment_basic_user,daj_vehicles.assignment_basic_user,model_daj_vehicles_assignment,base.group_user,1,1,1,0
+daj_vehicles.equipment_basic_user,daj_vehicles.equipment_basic_user,model_daj_vehicles_equipment,base.group_user,1,1,1,0
+daj_vehicles.vehicle_type_basic_user,daj_vehicles.vehicle_type_basic_user,model_daj_vehicles_vehicle_type,base.group_user,1,1,1,0
+daj_vehicles.vehicle_basic_system,daj_vehicles.vehicle_basic_system,model_daj_vehicles_vehicle,base.group_system,1,1,1,1
+daj_vehicles.assignment_basic_system,daj_vehicles.assignment_basic_system,model_daj_vehicles_assignment,base.group_system,1,1,1,1
+daj_vehicles.equipment_basic_system,daj_vehicles.equipment_basic_system,model_daj_vehicles_equipment,base.group_system,1,1,1,1
+daj_vehicles.vehicle_type_basic_system,daj_vehicles.vehicle_type_basic_system,model_daj_vehicles_vehicle_type,base.group_system,1,1,1,1

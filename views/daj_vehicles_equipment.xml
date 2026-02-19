@@ -1,0 +1,37 @@
+<odoo>
+    <data>
+        <record id="daj_vehicles.equipment_tree" model="ir.ui.view">
+            <field name="name">daj_vehicles.equipment.tree</field>
+            <field name="model">daj_vehicles.equipment</field>
+            <field name="arch" type="xml">
+                <tree string="Asignaciones de Vehículos">
+                    <field name="name" optional="show" />
+                    <field name="description" optional="show" />
+                </tree>
+            </field>
+        </record>
+
+        <record id="daj_vehicles.equipment_form" model="ir.ui.view">
+            <field name="name">daj_vehicles.equipment.form</field>
+            <field name="model">daj_vehicles.equipment</field>
+            <field name="arch" type="xml">
+                <form string="Equipamiento de Vehículo">
+                    <sheet>
+                        <group>
+                            <field name="name" />
+                            <field name="description" />
+                        </group>
+
+                        <group string="Vehículos asociados">
+                            <field name="vehicle_ids">
+                                <tree string="Vehículos">
+                                    <field name="name" />
+                                </tree>
+                            </field>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+    </data>
+</odoo>

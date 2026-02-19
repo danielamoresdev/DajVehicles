@@ -1,0 +1,55 @@
+<odoo>
+    <data>
+        <record id="daj_vehicles.assignment_tree" model="ir.ui.view">
+            <field name="name">daj_vehicles.assignment.tree</field>
+            <field name="model">daj_vehicles.assignment</field>
+            <field name="arch" type="xml">
+                <tree string="Asignaciones de Vehículos">
+                    <field name="vehicle_id" optional="show" />
+                    <field name="employee_id" optional="show" />
+                    <field name="start_date" optional="show" />
+                    <field name="end_date" optional="show" />
+                    <field name="notes" optional="hide" />
+                </tree>
+            </field>
+        </record>
+
+        <record id="daj_vehicles.assignment_form" model="ir.ui.view">
+            <field name="name">daj_vehicles.assignment.form</field>
+            <field name="model">daj_vehicles.assignment</field>
+            <field name="arch" type="xml">
+                <form string="Asignación de Vehículo">
+                    <sheet>
+                        <group>
+                            <field name="vehicle_id" />
+                            <field name="employee_id" />
+                            <field name="start_date" />
+                            <field name="end_date" />
+                            <field name="notes" />
+                        </group>
+                    </sheet>
+                    <div class="oe_chatter">
+                        <field name="message_follower_ids" widget="mail_followers" />
+                        <field name="activity_ids" widget="mail_activity" />
+                        <field name="message_ids" widget="mail_thread" />
+                    </div>
+                </form>
+            </field>
+        </record>
+
+        <record id="view_daj_vehicles_assignment_calendar" model="ir.ui.view">
+            <field name="name">daj_vehicles.assignment.calendar</field>
+            <field name="model">daj_vehicles.assignment</field>
+            <field name="arch" type="xml">
+                <calendar string="Asignaciones de Vehículos"
+                    date_start="start_date"
+                    date_stop="end_date"
+                    color="vehicle_id">
+                    <field name="vehicle_id" />
+                    <field name="employee_id" />
+                    <field name="notes" />
+                </calendar>
+            </field>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,19 @@
+<odoo>
+    <record id="vehicle_type_car" model="daj_vehicles.vehicle_type">
+        <field name="name">Turismo</field>
+        <field name="code">CAR</field>
+        <field name="description">Vehículos ligeros para uso diario y desplazamientos urbanos.</field>
+    </record>
+
+    <record id="vehicle_type_van" model="daj_vehicles.vehicle_type">
+        <field name="name">Furgoneta</field>
+        <field name="code">VAN</field>
+        <field name="description">Vehículos de carga para transporte de material.</field>
+    </record>
+
+    <record id="vehicle_type_electric" model="daj_vehicles.vehicle_type">
+        <field name="name">Eléctrico</field>
+        <field name="code">EV</field>
+        <field name="description">Vehículos eléctricos de bajo consumo.</field>
+    </record>
+</odoo>

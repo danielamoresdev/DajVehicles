@@ -1,0 +1,13 @@
+<odoo>
+  <data>
+    <record id="action_vehicle_fleet_report" model="ir.actions.report">
+      <field name="name">Estado de la flota</field>
+      <field name="model">daj_vehicles.vehicle</field>
+      <field name="report_type">qweb-pdf</field>
+      <field name="report_name">daj_vehicles.vehicle_fleet_report</field>
+      <field name="report_file">daj_vehicles.vehicle_fleet_report</field>
+      <field name="binding_model_id" ref="model_daj_vehicles_vehicle" />
+      <field name="binding_type">report</field>
+    </record>
+  </data>
+</odoo>
